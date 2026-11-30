@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy
+scipy
+matplotlib
+jupyter
+fetchcache @ git+https://github.com/hh-bb/fetchcache
